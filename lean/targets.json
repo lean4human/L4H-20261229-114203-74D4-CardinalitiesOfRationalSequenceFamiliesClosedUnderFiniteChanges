@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "7a12c31843501b23e60abea1a3a2923dd707d185cd3c4a0f2b8199ea0fa70e68",
-      "source": {
-        "revision": "54898dee47d1d7cd18d796e2ba9b390d413b8e66",
-        "path": "README.md",
-        "sha256": "e1af4207800e234ca5be10f5ed49a8fa1842202e09a52ad9022c41d0b343cc32",
-        "authors": [
-          "C. M. Hong"
-        ],
-        "locator": "Section 2, paragraph beginning More generally, p. 2",
-        "prior_credit": "C. M. Hong gives the classification and the construction by finite replacements in Section 2, with a Lean proof in the accompanying archive."
-      },
       "reading": {
         "en": {
           "statement": "For every cardinal $\\kappa$, a nonempty family $S\\subseteq\\mathbb Q^{\\mathbb N}$ of size $\\kappa$ that is closed under finite changes exists if and only if $\\aleph_0\\le\\kappa\\le 2^{\\aleph_0}$. Here closure means that for every $x\\in S$ and $y\\in\\mathbb Q^{\\mathbb N}$, if there exists $n\\in\\mathbb N$ such that $x_i=y_i$ for all $i\\ge n$, then $y\\in S$.",
@@ -35,7 +23,43 @@
           "title": "对有限次改动封闭的有理数序列族的所有可能基数",
           "value": "这个等价命题给出上下界，并要求为范围内每个基数构造相应的族，其中包括可能存在的所有中间基数。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Both endpoints are included. The empty family would evade the lower bound and is explicitly excluded. There is no assumption that an intermediate cardinal exists.",
+        "correspondence": {
+          "conclusion": "The equivalence asserts both that every witness has size in the stated interval and that every cardinal in the interval is attained.",
+          "correspondence": "Varying one coordinate gives the lower bound. The full sequence space supplies the upper bound. For existence the source closes a set of the requested size under changes of finite prefixes.",
+          "definitions": "Eventual agreement is equivalent to equality off a finite set of indices. The bound n may depend on both sequences. Cardinal.mk S counts the subtype of members.",
+          "hypotheses": "Nonemptiness and finite-change closure are requirements on the witness. The axiom of choice is part of the classical setting.",
+          "reviewer": "site-review-3XhiKzh_GLbLfPwZbMie2_ClheGvEP5hiZZiPXr3-pk",
+          "scope": "Section 2, paragraph beginning More generally, p. 2",
+          "source_statement": "For every cardinal $\\kappa$, a nonempty family $S\\subseteq\\mathbb Q^{\\mathbb N}$ of size $\\kappa$ that is closed under finite changes exists if and only if $\\aleph_0\\le\\kappa\\le 2^{\\aleph_0}$. Here closure means that for every $x\\in S$ and $y\\in\\mathbb Q^{\\mathbb N}$, if there exists $n\\in\\mathbb N$ such that $x_i=y_i$ for all $i\\ge n$, then $y\\in S$."
+        },
+        "dependencies": "Uses classical cardinal arithmetic with choice and the upper bound for rational sequences from Theorem 1. Both directions belong to the stated target.",
+        "domains": "The cardinal ranges over the first universe. The quantified sets consist of rational-valued sequences on the naturals.",
+        "evidence": {
+          "audit_sha256": "e1dd3cd8abb724882c717e5ccfab32dae07431940aa18fecda5cae796c452952",
+          "owner_pull_request": 1,
+          "proposal_sha256": "f2d2dbb740904659641c542726ca4bff0a8bf2dc64181a6d43ae88c981cc5713"
+        },
+        "nonvacuity": "The full sequence space and the sequences eventually equal to one supply witnesses at the two endpoints.",
+        "preparer": "site-publication-54898dee47d1d7cd18d796e2ba9b390d413b8e66",
+        "reviewer": "site-review-3XhiKzh_GLbLfPwZbMie2_ClheGvEP5hiZZiPXr3-pk",
+        "source_sha256": "e1af4207800e234ca5be10f5ed49a8fa1842202e09a52ad9022c41d0b343cc32",
+        "target_digest": "7a12c31843501b23e60abea1a3a2923dd707d185cd3c4a0f2b8199ea0fa70e68"
+      },
+      "source": {
+        "authors": [
+          "C. M. Hong"
+        ],
+        "locator": "Section 2, paragraph beginning More generally, p. 2",
+        "path": "README.md",
+        "prior_credit": "C. M. Hong gives the classification and the construction by finite replacements in Section 2, with a Lean proof in the accompanying archive.",
+        "revision": "54898dee47d1d7cd18d796e2ba9b390d413b8e66",
+        "sha256": "e1af4207800e234ca5be10f5ed49a8fa1842202e09a52ad9022c41d0b343cc32"
+      },
+      "state": "ready",
+      "target_digest": "7a12c31843501b23e60abea1a3a2923dd707d185cd3c4a0f2b8199ea0fa70e68"
     }
   }
 }

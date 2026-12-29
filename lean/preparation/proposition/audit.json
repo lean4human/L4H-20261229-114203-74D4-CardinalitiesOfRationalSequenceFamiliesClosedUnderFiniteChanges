@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "An empty family would have size zero and satisfy closure vacuously, so the nonemptiness guard is essential.",
+      "clause": "family",
+      "conclusion": "The family whose size is compared with kappa is the same family satisfying the closure condition.",
+      "definitions": "The family type is a set of rational-valued functions on Nat and nonemptiness is a separate conjunct.",
+      "dependencies": "The archive uses Rich to conjoin nonemptiness and closure on this same function space.",
+      "hypotheses": "Nonemptiness ensures the lower-bound proof can start with an actual member and vary a coordinate.",
+      "nonvacuity": "The eventually-one family realizes the least allowed cardinal and is visibly nonempty.",
+      "quantifiers": "An existential family is chosen for each small cardinal in the forward condition of the equivalence.",
+      "scope_and_credit": "The opening sentence of the More generally paragraph on page 2 explicitly requires a nonempty family.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Unchanged sequences share a tail from zero. A single edit at j permits cutoff j plus one.",
+      "clause": "closure",
+      "conclusion": "The second sequence must belong to the very same family when these conditions hold.",
+      "definitions": "Agreement from a natural cutoff onward is equivalent to having a finite set of changed indices.",
+      "dependencies": "The equivalence between a bounded subset of Nat and a finite set of edits follows from finiteness of prefixes and existence of a maximum.",
+      "hypotheses": "The antecedent requires the first sequence to belong to the family and the second to share a tail.",
+      "nonvacuity": "The full rational sequence space and the eventually-one family both satisfy this implication.",
+      "quantifiers": "Every member and every rational sequence eventually equal to it are tested by the closure implication.",
+      "scope_and_credit": "The finite-change condition of Hong's page 2 paragraph is expanded in Tail and Rich in the embedded archive.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Both endpoints occur, using the constant-tail family at the lower end and the full sequence space at the upper end.",
+      "clause": "range",
+      "conclusion": "Existence is equivalent to the inclusive range from aleph zero to the continuum.",
+      "definitions": "Cardinal.mk computes the size of the subtype of members of the chosen set and continuum is two to the aleph zero.",
+      "dependencies": "The embedded spectrum theorem proves the same equivalence, with Rich folded as a definition.",
+      "hypotheses": "The prose uses choice to select a subset of the full sequence space of the desired size before taking its saturation.",
+      "nonvacuity": "The lower endpoint gives a witness independent of whether any intermediate cardinal exists.",
+      "quantifiers": "The universal cardinal binder surrounds both directions. Each admitted cardinal has its own family.",
+      "scope_and_credit": "The construction and both bounds appear in the More generally paragraph on page 2.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A finite positive cardinal fails the first inequality and a cardinal above the continuum fails the second.",
+      "clause": "bounds",
+      "conclusion": "The saturation has at least the seed size by inclusion and at most that same size by the countable patch bound.",
+      "definitions": "The lower bound embeds the rationals by varying coordinate zero. The upper bound includes the family into the full sequence space.",
+      "dependencies": "The archive combines lower, full_size, includes, saturated and sat_bound to prove spectrum.",
+      "hypotheses": "For sufficiency the seed set has the required infinite size and a finite-prefix patch is enough to reach every point of its saturation.",
+      "nonvacuity": "The rationals embed in the constant-tail family by fixing all but one coordinate, exhibiting the lower bound concretely.",
+      "quantifiers": "The necessary inequalities hold for every nonempty closed family, and the sufficient construction starts from an arbitrary cardinal satisfying them.",
+      "scope_and_credit": "Hong gives the coordinate-line bound and countable-prefix construction on page 2. Both are included in the audited equivalence.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "f2d2dbb740904659641c542726ca4bff0a8bf2dc64181a6d43ae88c981cc5713",
+  "repository": "lean4human/L4H-20261229-114203-74D4-CardinalitiesOfRationalSequenceFamiliesClosedUnderFiniteChanges",
+  "reviewer_operation": "site-review-3XhiKzh_GLbLfPwZbMie2_ClheGvEP5hiZZiPXr3-pk",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The checked Lean equivalence has the same small-cardinal domain as the paper's rational sequence space. Each condition in the existential is present, including nonemptiness, agreement from an index onward and equality of the family size with the prescribed cardinal.",
+  "source_digest": "e1af4207800e234ca5be10f5ed49a8fa1842202e09a52ad9022c41d0b343cc32",
+  "target_id": "proposition"
+}
