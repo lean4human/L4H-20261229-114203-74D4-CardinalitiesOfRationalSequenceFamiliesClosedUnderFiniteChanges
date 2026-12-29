@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261229-114203-74D4-CardinalitiesOfRationalSequenceFamiliesClosedUnderFiniteChanges",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "7a12c31843501b23e60abea1a3a2923dd707d185cd3c4a0f2b8199ea0fa70e68",
+      "source": {
+        "revision": "54898dee47d1d7cd18d796e2ba9b390d413b8e66",
+        "path": "README.md",
+        "sha256": "e1af4207800e234ca5be10f5ed49a8fa1842202e09a52ad9022c41d0b343cc32",
+        "authors": [
+          "C. M. Hong"
+        ],
+        "locator": "Section 2, paragraph beginning More generally, p. 2",
+        "prior_credit": "C. M. Hong gives the classification and the construction by finite replacements in Section 2, with a Lean proof in the accompanying archive."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every cardinal $\\kappa$, a nonempty family $S\\subseteq\\mathbb Q^{\\mathbb N}$ of size $\\kappa$ that is closed under finite changes exists if and only if $\\aleph_0\\le\\kappa\\le 2^{\\aleph_0}$. Here closure means that for every $x\\in S$ and $y\\in\\mathbb Q^{\\mathbb N}$, if there exists $n\\in\\mathbb N$ such that $x_i=y_i$ for all $i\\ge n$, then $y\\in S$.",
+          "title": "Possible sizes of rational sequence families closed under finite changes",
+          "value": "The equivalence identifies both bounds and requires a family at every admissible cardinality. It includes any intermediate cardinalities that may exist."
+        },
+        "zh": {
+          "statement": "对任意基数 $\\kappa$，存在基数为 $\\kappa$ 且对有限次改动封闭的非空族 $S\\subseteq\\mathbb Q^{\\mathbb N}$，当且仅当 $\\aleph_0\\le\\kappa\\le 2^{\\aleph_0}$。这里的封闭性是指对任意 $x\\in S$ 和 $y\\in\\mathbb Q^{\\mathbb N}$，若存在 $n\\in\\mathbb N$ 使得所有 $i\\ge n$ 都满足 $x_i=y_i$，则 $y\\in S$。",
+          "title": "对有限次改动封闭的有理数序列族的所有可能基数",
+          "value": "这个等价命题给出上下界，并要求为范围内每个基数构造相应的族，其中包括可能存在的所有中间基数。"
+        }
+      }
+    }
+  }
 }
